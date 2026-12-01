@@ -44,3 +44,66 @@ for num in numbers:
         seen.add(num)
 
 print(duplicates)
+
+
+# Q4. Find the second-largest distinct number
+numbers = [10, 20, 30, 40, 40]
+
+unique_numbers = list(set(numbers))
+
+unique_numbers.sort(reverse=True)
+
+if len(unique_numbers) >= 2:
+    print(unique_numbers[1])
+else:
+    print("Second-largest number does not exist")
+
+# Q5. Count the frequency of each character
+text = "banana"
+
+frequency = {}
+
+for char in text:
+    frequency[char] = frequency.get(char, 0) + 1
+
+print(frequency)
+
+# Q6. Find the largest number in a list without using max()
+numbers = [10, 50, 20, 80, 30]
+
+largest = numbers[0]
+
+for num in numbers:
+    if num > largest:
+        largest = num
+
+print(largest)
+
+# Q7. Check whether two strings are anagrams
+str1 = "listen"
+str2 = "silent"
+
+if sorted(str1) == sorted(str2):
+    print("Anagrams")
+else:
+    print("Not Anagrams")
+
+# Q8. Remove duplicates from a list while preserving order
+numbers = [1, 2, 2, 3, 4, 4, 5]
+
+unique = list(dict.fromkeys(numbers))
+
+print(unique)
+
+# Q10. Find the missing number from 1 to N
+numbers = [1, 2, 3, 5]
+
+n = 5
+
+expected_sum = n * (n + 1) // 2
+
+actual_sum = sum(numbers)
+
+missing = expected_sum - actual_sum
+
+print(missing)
