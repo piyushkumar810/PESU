@@ -1,5 +1,4 @@
 # Q1. Reverse a string
-
 a="piyush"
 reversed_a=a[::-1]
 print(reversed_a)
@@ -90,3 +89,21 @@ expected_sum = n * (n + 1) // 2
 actual_sum = sum(numbers)
 missing = expected_sum - actual_sum
 print(missing)
+
+# questions from linked list
+'''
+Priority	Topic	                   What interviewer checks
+--------------------------------------------------------------------
+1	        Reverse Linked List	         Pointer manipulation
+2	        Detect Cycle	             Floyd's Cycle Detection
+3	        Find Middle Node             Slow and fast pointers
+4	        Remove Nth Node from End	 Two-pointer technique
+5	        Merge Two Sorted Lists	     Iteration and recursion
+6	        Find Intersection	         Pointer switching
+7	        Palindrome Linked List	     Reverse second half
+8	        Add Two Numbers	             Carry handling
+9	        Rotate Linked List	         Pointer connections
+10	        Sort Linked List	         Merge Sort
+11	        Reverse Nodes in K-Group     Advanced pointer manipulation
+12	        LRU Cache	                 Doubly linked list + HashMap
+'''
