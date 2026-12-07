@@ -557,3 +557,20 @@ SECTION C: 1 MARK QUESTIONS (MCQS) [16 QUESTIONS]
 
 if __name__ == "__main__":
     print("Next.js WAF Syllabus Exam Preparation Notes Successfully Executed.")
+
+# ---------------------- dynamic routing----------------------
+# export default async function StudentPage({
+#     params
+# }: {
+#     params: Promise<{ id: string }>
+# }) {
+
+#     const { id } = await params;
+
+#     return (
+#         <div>
+#             <h1>Student Details</h1>
+#             <p>Student ID: {id}</p>
+#         </div>
+#     );
+# }
