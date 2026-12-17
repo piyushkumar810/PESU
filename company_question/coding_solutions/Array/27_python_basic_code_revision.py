@@ -40,7 +40,6 @@ for num in numbers:
 
 print(duplicates)
 
-
 # Q4. Find the second-largest distinct number
 numbers = [10, 20, 30, 40, 40]
 unique_numbers = list(set(numbers))
