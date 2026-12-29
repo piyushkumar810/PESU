@@ -26,10 +26,27 @@ def is_prime(n):
 
     return True
 
-
 n = 29
-
 if is_prime(n):
     print("Prime Number")
 else:
     print("Not a Prime Number")
+
+
+# Palindrome Number
+def palindrome_number():
+    n = int(input("Enter a number: "))
+    d = n
+    s = 0
+
+    while d != 0:
+        r = d % 10
+        d = d // 10
+        s = s * 10 + r
+
+    if n == s:
+        print("Yes", n, "is a palindrome")
+    else:
+        print(n, "is not a palindrome number")
+
+palindrome_number()
