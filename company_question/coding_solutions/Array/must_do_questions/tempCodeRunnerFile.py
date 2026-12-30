@@ -1,16 +1,13 @@
-def palindrom_number():
-    n=int(input("enter a number"))
-    d=n
-    s=0
+def fibonacci_series():
 
-    while(d!=0):
-        r=n%10
-        d=n/10
-        s=s*10+r
+    n=int(input("enter no of turm you want"))
+    a=0
+    b=1
 
-    if(n==s):
-        print("yes", n ,"is pallindrom")
-    else:
-        print(n,"is not an pallindrom number")
+    for i in range(n):
+        print(a, end=" ")
+        c=a+b
+        a=b
+        b=c
 
-palindrom_number()
+fibonacci_series()
