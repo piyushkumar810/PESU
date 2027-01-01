@@ -54,3 +54,86 @@ For your fresher/internship preparation, start with these 10:
 9. Container With Most Water
 10. Product of Array Except Self
 '''
+
+#1 Find the largest element in an array
+def largest():
+    arr=[1,45,21,65,23,65,3,23]
+
+    greatest=arr[0]
+    for i in range(1,len(arr)):
+        if(arr[i]>greatest):
+            greatest=arr[i]
+
+    print(greatest)
+
+largest()
+
+# Find the second largest element
+def second_largest():
+    arr=[1,45,21,65,23,65,3,23]
+
+    largest=sec_largest=float("-inf")
+    for i in range(len(arr)):
+        if(arr[i]>largest):
+            sec_largest=largest
+            largest=arr[i]
+
+        elif(largest>arr[i]>sec_largest):
+            sec_largest=arr[i]
+
+    print(sec_largest)
+
+second_largest()
+
+        
+# Reverse an array
+def rev():
+    arr=[1,2,3,4,5,6,78]
+    reversed_array=arr[::-1]
+    print(reversed_array)
+rev()
+# ------------or using two pointer
+def rev_arr():
+    arr=[1,2,3,4,5,6,78]
+    left=0
+    right=len(arr)-1
+    while(left<right):
+        arr[left], arr[right]=arr[right], arr[left]
+        left=left+1
+        right=right-1
+    print(arr)
+
+rev_arr()
+
+
+# Check if an array is sorted
+def check_sorted():
+    arr = [1, 3, 4, 56, 67, 89, 97, 100]
+
+    for i in range(len(arr)-1):
+        if arr[i] > arr[i+1]:
+            print("Array is not sorted")
+            return
+
+    print("Array is sorted")
+
+check_sorted()
+
+
+
+# Remove duplicates from a sorted array
+# 1st approach easy one -> taking empty list
+def remove_duplicate():
+    arr=[1,4,4,8,9,12,12,14,18,18,100,100,100]
+    new_arr=[]
+
+    for i in range(len(arr)):
+        if(arr[i] not in new_arr):
+            new_arr.append(arr[i])
+    print(new_arr)
+
+remove_duplicate()
+# 2nd approach -> two pointer
+def second_approach_remove_duplicate():
+    arr=[1,4,4,8,9,12,12,14,18,18,100,100,100]
+    

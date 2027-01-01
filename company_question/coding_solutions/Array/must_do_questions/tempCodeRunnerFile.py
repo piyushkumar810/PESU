@@ -1,13 +1,11 @@
-def fibonacci_series():
+def remove_duplicate():
+    arr=[1,4,4,8,9,12,12,14,18,18,100,100,100]
+    new_arr=[]
 
-    n=int(input("enter no of turm you want"))
-    a=0
-    b=1
+    for i in range(len(arr)):
+        if(arr[i] not in new_arr):
+            new_arr.append(arr[i])
 
-    for i in range(n):
-        print(a, end=" ")
-        c=a+b
-        a=b
-        b=c
+    print(new_arr)
 
-fibonacci_series()
+remove_duplicate()
